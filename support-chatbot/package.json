@@ -1,0 +1,25 @@
+{
+  "name": "support-chatbot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Support chatbot grounded in help-center articles, built on the Claude API.",
+  "scripts": {
+    "ingest": "tsx src/ingest.ts",
+    "chat": "tsx src/cli.ts",
+    "serve": "tsx src/server.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
