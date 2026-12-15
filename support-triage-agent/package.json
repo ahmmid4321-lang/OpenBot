@@ -1,0 +1,22 @@
+{
+  "name": "support-triage-agent",
+  "version": "1.0.0",
+  "description": "Nightly triage agent for the support queue, on Claude Managed Agents",
+  "scripts": {
+    "setup": "tsx src/setup.ts",
+    "nightly": "tsx src/nightly.ts",
+    "typecheck": "tsc -p .",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "type": "module"
+}
